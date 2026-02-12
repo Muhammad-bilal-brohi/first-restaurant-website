@@ -1,0 +1,55 @@
+/* LIST STYLE */
+ol{
+    /* list-style: disc; */
+    /* list-style-image: url(./Assets/icons/favorite\ \(2\).png); */
+    /* list-style-position: inside; */
+    /* ----------All In One Tag------------ */
+    /* list-style: disc url(./Assets/icons/favorite\ \(2\).png)  inside; */
+}
+table{
+    width: 400px;
+    border: 2px solid red;
+    background-color: yellow;
+    height: 100px;
+    empty-cells: hide;
+    /* border-collapse:; */
+}
+td{
+    /* border: 2px solid grey; */
+    border-top: 2px solid rgba(3, 255, 83, 0.938);
+    border-left: 2px dotted rgb(23, 2, 61);
+    border-right: 2px dotted rgba(194, 10, 163, 0.63);
+    border-bottom: 2px double rgb(228, 15, 68);
+    border-radius: 10px;
+    text-align: center;
+    
+}
+.s1{
+    background-color: burlywood;
+}
+.s2{
+    background-color: cadetblue;
+}
+input{
+    width: 300px;
+    background-color: red;
+    color: white;
+    border: 2px solid blueviolet;
+    outline: none;
+    border-radius: 40px;
+    padding-left: 30px;
+    box-shadow: 2px 3px 30px rgb(0, 0, 0);
+    background-image: url(./Assets/image/—Pngtree—google\ email\ mailbox\ icon\ vector_12256703.png);
+    background-position: 10px;
+    background-size: 15px;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+/* input:hover{
+    background-color: aqua;
+    color: rgb(1, 90, 131);
+} */
+::placeholder{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
